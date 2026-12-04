@@ -2,45 +2,36 @@
 // languages) or an { id, en } pair.
 
 export const hero = {
-  greeting: { id: 'Halo, saya', en: "Hi, I'm" },
-  // The prefix changes together with the typed role.
-  roles: [
-    { prefix: 'Fullstack Developer', role: 'Frontend Developer' },
-    { prefix: 'Fullstack Developer', role: 'Backend Developer' },
-    { prefix: 'Cybersecurity', role: 'Web Security' },
-  ],
+  role: 'Security-minded Fullstack Developer',
   bio: {
-    id: 'Saya membangun aplikasi web dari database sampai antarmuka, dengan perhatian khusus pada keamanan. Sistem yang saya buat dipakai untuk pekerjaan sehari-hari: layanan surat desa, arsip kantor kecamatan, dan perpustakaan sekolah.',
-    en: 'I build web applications from the database to the interface, with a particular eye on security. My systems handle everyday work: village letter services, a district office archive, and a school library.',
+    id: 'Saya membangun aplikasi web dari database sampai antarmuka, dan memperlakukan keamanan sebagai bagian dari desain, bukan tambahan di akhir.',
+    en: 'I build web applications from the database to the interface, and treat security as part of the design, not an afterthought.',
   },
   ctaProjects: { id: 'Lihat proyek', en: 'View projects' },
   ctaCv: { id: 'Unduh CV', en: 'Download CV' },
   scroll: { id: 'Gulir', en: 'Scroll' },
   scrollLabel: { id: 'Gulir ke bagian Tentang', en: 'Scroll to the About section' },
-  // Terminal greetings; each page starts with its own language.
-  greetings: [
-    ['Indonesia', 'python', 'hello_indonesia.py', 'Halo, dunia!'],
-    ['English', 'node', 'hello_english.js', 'Hello, world!'],
-    ['Jawa', 'php', 'hello_jawa.php', 'Sugeng rawuh, jagad!'],
-    ['日本語', 'python', 'hello_japanese.py', 'こんにちは、世界！'],
-    ['Español', 'python', 'hello_spanish.py', '¡Hola, mundo!'],
-    ['Français', 'python', 'hello_french.py', 'Bonjour, le monde !'],
-    ['한국어', 'python', 'hello_korean.py', '안녕하세요, 세계!'],
-    ['中文', 'python', 'hello_mandarin.py', '你好，世界！'],
-  ],
 };
 
 export const about = {
   eyebrow: { id: '01 // TENTANG', en: '01 // ABOUT' },
   title: { id: 'Tentang Saya', en: 'About Me' },
   photoAlt: { id: 'Foto Naufal Izzuddin Taufik', en: 'Photo of Naufal Izzuddin Taufik' },
-  role: 'Fullstack Developer',
   open: { id: 'Terbuka untuk peluang kerja', en: 'Open to work' },
-  quote: { id: '“Saya senang membangun sistem web dari balik layar.”', en: '“I enjoy building web systems from behind the scenes.”' },
-  paragraph: {
-    id: 'Saya Naufal, lulusan S1 Teknik Komputer yang tertarik pada **pengembangan perangkat lunak**, terutama bagaimana data tersusun, bagaimana sistem tetap aman, dan bagaimana semuanya berjalan lancar. Saya suka memahami masalah sampai ke akarnya sebelum menulis kode, terbiasa bekerja rapi, dan terbuka pada masukan. Saya **terus belajar** hal baru, terutama di bidang web, jaringan, dan keamanan siber.',
-    en: "I'm Naufal, a Computer Engineering graduate interested in **software development**: how data is structured, how systems stay secure, and how everything runs smoothly. I like to understand a problem down to its root before writing code, I work tidily, and I welcome feedback. I **keep learning**, especially in web development, networking, and cybersecurity.",
-  },
+  paragraphs: [
+    {
+      id: 'Setiap fitur saya mulai dari pertanyaan yang sama: data apa yang disimpan, siapa yang boleh mengubahnya, dan bagaimana kalau ada yang mencoba menyalahgunakannya. Dari situ saya merancang tabel, API, dan antarmukanya.',
+      en: 'Every feature starts with the same questions for me: what data is stored, who is allowed to change it, and what happens if someone tries to misuse it. From there I design the tables, the API, and the interface.',
+    },
+    {
+      id: 'Bagi saya, **keamanan web** bukan pekerjaan tambahan di akhir proyek, melainkan bagian dari cara saya membangun: memvalidasi setiap input, membatasi akses sesuai peran, dan mencatat setiap perubahan penting. Hal-hal ini jarang terlihat pengguna, tapi membuat aplikasi bisa dipercaya.',
+      en: 'To me, **web security** is not an add-on at the end of a project but part of how I build: validating every input, restricting access by role, and logging every important change. Users rarely see this work, but it is what makes an application trustworthy.',
+    },
+    {
+      id: 'Lulusan Teknik Komputer Universitas Diponegoro. Sekarang terbuka untuk posisi **Fullstack Developer**, sambil terus mendalami keamanan aplikasi web.',
+      en: 'Computer Engineering graduate from Diponegoro University, open to **Fullstack Developer** roles while going deeper into web application security.',
+    },
+  ],
   workLabel: { id: '// cara bekerja', en: '// how I work' },
   softSkills: [
     ['grid', { id: 'Pemecahan Masalah', en: 'Problem Solving' }, { id: 'Memecah masalah besar menjadi langkah kecil yang bisa diselesaikan satu per satu.', en: 'Breaking big problems into small steps that can be solved one at a time.' }],

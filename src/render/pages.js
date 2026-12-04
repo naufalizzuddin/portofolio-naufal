@@ -14,7 +14,7 @@ function personLd(lang) {
     name: person.name,
     url: abs(paths.home[lang]),
     image: abs(person.photo),
-    jobTitle: 'Fullstack Developer',
+    jobTitle: 'Security-minded Fullstack Developer',
     email: `mailto:${person.email}`,
     sameAs: [person.github, person.linkedin],
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universitas Diponegoro' },

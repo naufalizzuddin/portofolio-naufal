@@ -175,7 +175,7 @@ export const projects = [
       { id: 'Skema MariaDB dengan foreign key, UNIQUE, CHECK, dan index untuk setiap daftar.', en: 'A MariaDB schema with foreign keys, UNIQUE and CHECK constraints, and indexes for every list.' },
       { id: 'Aturan peminjaman: maksimal 3 buku aktif, siswa terlambat tidak bisa meminjam lagi, dan denda per hari.', en: 'Loan rules: at most 3 active books, students with overdue books cannot borrow, and daily fines.' },
       { id: 'CSS dan JavaScript buatan sendiri tanpa framework, hanya ±9 KB dan ±2 KB setelah kompresi.', en: 'Hand-written CSS and JavaScript with no framework, only ~9 KB and ~2 KB compressed.' },
-      { id: '41 test otomatis, termasuk percobaan SQL injection, XSS, dan upload file berbahaya, dijalankan di GitHub Actions.', en: '41 automated tests, including SQL injection, XSS, and malicious-upload attempts, run on GitHub Actions.' },
+      { id: '41 test otomatis, termasuk pengujian keamanan, dijalankan di GitHub Actions.', en: '41 automated tests, including security tests, run on GitHub Actions.' },
     ],
     gallery: [
       {

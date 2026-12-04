@@ -1,6 +1,6 @@
-// Site-wide settings. Change SITE_URL once the production domain is final:
+// Site-wide settings. SITE_URL is the production domain;
 // it is used for canonical links, hreflang, Open Graph, and the sitemap.
-export const SITE_URL = 'https://portofolio-naufal.vercel.app';
+export const SITE_URL = 'https://naufalizzuddin.vercel.app';
 
 export const person = {
   name: 'Naufal Izzuddin Taufik',
@@ -51,7 +51,7 @@ export const ui = {
 
 export const meta = {
   home: {
-    title: { id: 'Naufal Izzuddin Taufik | Fullstack Developer', en: 'Naufal Izzuddin Taufik | Fullstack Developer' },
+    title: { id: 'Naufal Izzuddin Taufik | Security-minded Fullstack Developer', en: 'Naufal Izzuddin Taufik | Security-minded Fullstack Developer' },
     description: {
       id: 'Portofolio Naufal Izzuddin Taufik, lulusan Teknik Komputer UNDIP. Proyek Dekstra, Arsipal, dan Perpusku lengkap dengan tampilan halamannya, serta sertifikat web, jaringan, keamanan siber, dan data.',
       en: 'Portfolio of Naufal Izzuddin Taufik, a Computer Engineering graduate from Diponegoro University. Case studies of Dekstra, Arsipal, and Perpusku with page-by-page screenshots, plus certificates in web, networking, cybersecurity, and data.',

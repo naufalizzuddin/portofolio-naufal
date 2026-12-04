@@ -13,22 +13,13 @@ const sectionHead = (lang, s, extra = '') => html`<div class="section-head">
 </div>`;
 
 function heroSection(lang) {
-  // Each page starts the terminal loop in its own language.
-  const start = lang === 'en' ? 1 : 0;
-  const greetings = [...hero.greetings.slice(start), ...hero.greetings.slice(0, start)];
-  const [first] = greetings;
-  const initial = hero.roles[1];
-  const data = JSON.stringify({ roles: hero.roles, greetings, initialRole: 1 }).replace(/</g, '\\u003c');
   return html`<section id="top" class="hero">
   <div class="hero-dots" aria-hidden="true"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="container-page hero-grid">
     <div class="hero-copy">
-      <div>
-        <p class="hero-greeting">${t(hero.greeting, lang)}</p>
-        <h1 class="hero-name">${person.name}<span class="text-accent">.</span></h1>
-      </div>
-      <p class="hero-role"><span id="role-prefix">${initial.prefix}:</span> <span class="hero-role-typed"><span id="typewriter-text">${initial.role}</span><span class="cursor-blink" aria-hidden="true">|</span></span></p>
+      <h1 class="hero-name">${person.name}<span class="text-accent">.</span></h1>
+      <p class="hero-role">${hero.role}</p>
       <p class="hero-bio">${t(hero.bio, lang)}</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">${t(hero.ctaProjects, lang)} ${icon('arrowUpRight', 'icon-sm')}</a>
@@ -40,45 +31,25 @@ function heroSection(lang) {
         </div>
       </div>
     </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="terminal-badge anim-float-badge"><span class="dot"></span><span id="terminal-badge-lang">${first[0]}</span></div>
-      <div class="terminal anim-float-card">
-        <div class="terminal-bar"><span class="lights"><i></i><i></i><i></i></span><span class="terminal-title">naufal@portfolio: ~/hello</span><span class="terminal-status"><i></i>active</span></div>
-        <div class="terminal-body">
-          <div><span class="prompt">$</span> <span id="terminal-cmd-display">${first[1]} ${first[2]}</span><span class="cursor-block cursor-blink">█</span></div>
-          <div id="terminal-live-output" class="terminal-output">${first[3]}</div>
-        </div>
-      </div>
-    </div>
   </div>
   <div class="hero-foot"><div class="container-page"><a class="scroll-cue scroll-bounce" href="#about" aria-label="${t(hero.scrollLabel, lang)}">${t(hero.scroll, lang)} ${icon('chevronDown', 'icon-sm')}</a></div></div>
-  <script type="application/json" id="hero-data">${raw(data)}</script>
 </section>`;
 }
 
 function aboutSection(lang) {
   return html`<section id="about" class="section">
   ${sectionHead(lang, about)}
-  <div class="card profile-card">
-    <div class="profile-main">
-      <div class="profile-photo">
-        <img src="${person.photo}" alt="${t(about.photoAlt, lang)}" width="340" height="425" loading="lazy" decoding="async">
-      </div>
-      <div class="profile-text">
-        <h3 class="text-2xl sm:text-[28px] font-display font-bold tracking-tight">${person.name}</h3>
-        <p class="text-muted">${about.role}</p>
-        <div class="flex flex-wrap gap-2 pt-2">
-          <span class="pill">${t(person.university, lang)}</span>
-          <span class="pill">${t(person.location, lang)}</span>
-          <span class="pill pill-accent"><span class="pulse-dot"></span>${t(about.open, lang)}</span>
-        </div>
+  <div class="about-grid">
+    <div class="profile-photo">
+      <img src="${person.photo}" alt="${t(about.photoAlt, lang)}" width="340" height="425" loading="lazy" decoding="async">
+    </div>
+    <div class="about-text">
+      ${about.paragraphs.map((text) => html`<p class="rich">${rich(t(text, lang))}</p>`)}
+      <div class="flex flex-wrap gap-2 pt-1">
+        <span class="pill">${t(person.location, lang)}</span>
+        <span class="pill pill-accent"><span class="pulse-dot"></span>${t(about.open, lang)}</span>
       </div>
     </div>
-    <a class="btn btn-ghost-accent" href="${person.cv}" download>${icon('download', 'icon-sm')} ${t(hero.ctaCv, lang)}</a>
-  </div>
-  <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
-    <p class="lg:col-span-5 quote">${t(about.quote, lang)}</p>
-    <p class="lg:col-span-7 text-muted text-base sm:text-lg leading-relaxed rich">${rich(t(about.paragraph, lang))}</p>
   </div>
   <div class="flex flex-col gap-4">
     <span class="eyebrow">${t(about.workLabel, lang)}</span>

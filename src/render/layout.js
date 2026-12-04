@@ -29,7 +29,7 @@ function head({ lang, alt, title, description, ogType, jsonLd }) {
 <meta property="og:image" content="${abs('/og-image.png')}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${person.name} · Fullstack Developer">
+<meta property="og:image:alt" content="${person.name} · Security-minded Fullstack Developer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${title}">
 <meta name="twitter:description" content="${description}">

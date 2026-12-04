@@ -124,43 +124,22 @@ html.light .theme-icon-moon { display: none; }
 .hero-dots { @apply pointer-events-none absolute inset-0 opacity-40; background-image: radial-gradient(rgb(var(--c-line) / 0.09) 1px, transparent 1px); background-size: 24px 24px; mask-image: radial-gradient(ellipse 65% 65% at 50% 45%, #000 30%, transparent 85%); }
 .hero-glow { @apply pointer-events-none absolute right-[5%] top-1/4 h-[460px] w-[460px] rounded-full bg-accent-fill/[0.06] blur-[120px]; }
 .hero-grid { @apply relative z-10 grid flex-1 grid-cols-1 items-center gap-12 py-14 lg:grid-cols-12 lg:gap-16; }
-.hero-copy { @apply flex flex-col gap-7 lg:col-span-7; }
-.hero-greeting { @apply text-xl font-medium tracking-tight text-subtle md:text-2xl; }
+.hero-copy { @apply flex max-w-3xl flex-col gap-6 lg:col-span-9; }
 .hero-name { @apply font-display font-bold leading-[1.08] tracking-tight; font-size: clamp(2.6rem, 5.5vw, 4.75rem); }
-.hero-role { @apply flex min-h-[36px] flex-wrap items-baseline gap-x-2 text-xl font-medium text-muted sm:text-2xl; }
-.hero-role-typed { @apply inline-flex items-center font-mono text-lg font-semibold text-accent sm:text-xl; }
+.hero-role { @apply font-mono text-lg font-semibold text-accent sm:text-xl; }
 .hero-bio { @apply max-w-xl text-base leading-relaxed text-muted sm:text-lg; }
 .hero-actions { @apply flex flex-wrap items-center gap-4; }
 .hero-social { @apply flex items-center gap-2 border-l border-line/15 pl-3; }
-.hero-visual { @apply relative mx-auto w-full max-w-[480px] lg:col-span-5; }
 .hero-foot { @apply relative z-10 border-t border-line/5 py-3.5; }
 .scroll-cue { @apply inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-subtle transition-colors hover:text-accent; }
 
-/* The terminal stays dark in both themes, like a real terminal window. */
-.terminal { @apply relative overflow-hidden rounded-2xl border border-[#26262a] bg-[#111113] shadow-[0_24px_50px_rgba(0,0,0,0.55)]; }
-.terminal-bar { @apply flex h-10 items-center justify-between border-b border-[#26262a] bg-[#161619] px-4; }
-.terminal-bar .lights { @apply flex gap-2; }
-.terminal-bar .lights i { @apply h-3 w-3 rounded-full bg-[#3a393a]; }
-.terminal-bar .lights i:first-child { @apply bg-[#facc15] shadow-[0_0_6px_rgba(250,204,21,0.5)]; }
-.terminal-title { @apply truncate px-2 font-mono text-xs text-zinc-400; }
-.terminal-status { @apply flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-zinc-500; }
-.terminal-status i { @apply h-1.5 w-1.5 rounded-full bg-emerald-400 motion-safe:animate-pulse; }
-.terminal-body { @apply min-h-[200px] p-5 font-mono text-[13px] leading-[1.7] text-zinc-200 sm:text-[13.5px]; }
-.terminal-body .prompt { @apply select-none text-zinc-500; }
-.terminal-output { @apply mt-2 min-h-[24px] font-medium text-[#facc15]; }
-.cursor-block { @apply ml-0.5 text-sm text-[#facc15]; }
-.terminal-badge { @apply pointer-events-none absolute -right-2 -top-3.5 z-20 flex items-center gap-1.5 rounded-full border border-[#facc15]/30 bg-[#18181b]/95 px-3 py-1 text-[11px] font-medium text-zinc-200 shadow-lg sm:-right-4; }
-.terminal-badge .dot { @apply h-1.5 w-1.5 rounded-full bg-[#facc15]; }
-html.light .terminal { box-shadow: 0 24px 50px rgb(0 0 0 / 0.18); }
 
 /* ---------- About ---------- */
-.profile-card { @apply flex flex-wrap items-center justify-between gap-6 p-6 transition-colors hover:border-accent/20; }
-.profile-main { @apply flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-6; }
-.profile-photo { @apply relative aspect-[4/5] w-[120px] shrink-0 sm:w-[170px]; }
+.about-grid { @apply grid grid-cols-1 items-start gap-8 sm:grid-cols-[auto_1fr] lg:gap-12; }
+.about-text { @apply flex max-w-3xl flex-col gap-4 text-base leading-relaxed text-muted sm:text-lg; }
+.profile-photo { @apply relative aspect-[4/5] w-[160px] shrink-0 sm:w-[200px] lg:w-[240px]; }
 .profile-photo img { @apply relative z-10 h-full w-full rounded-2xl border border-line/10 object-cover object-top shadow-lg; }
 .profile-photo::after { content: ''; @apply pointer-events-none absolute -bottom-1.5 -right-1.5 h-full w-full rounded-2xl border border-accent/40; }
-.profile-text { @apply flex flex-col gap-1; }
-.quote { @apply border-l-4 border-accent-fill py-2 pl-6 font-display text-2xl font-semibold leading-[1.3] tracking-tight sm:text-[28px]; }
 
 /* ---------- Projects (home) ---------- */
 .project-card { @apply grid grid-cols-1 overflow-hidden lg:grid-cols-12; }
@@ -283,13 +262,7 @@ html.light .terminal { box-shadow: 0 24px 50px rgb(0 0 0 / 0.18); }
 .footer-links a { @apply inline-flex items-center gap-2 font-mono text-[13px] text-muted transition-colors hover:text-accent; }
 
 /* ---------- Motion ---------- */
-@keyframes float-card { 0%, 100% { transform: translateY(0) rotate(1deg); } 50% { transform: translateY(-5px) rotate(1deg); } }
-@keyframes float-badge { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
-@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
 @keyframes bounce-slow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
-.anim-float-card { animation: float-card 6s ease-in-out infinite; }
-.anim-float-badge { animation: float-badge 4.5s ease-in-out infinite; }
-.cursor-blink { @apply ml-0.5 text-accent; animation: blink 0.9s infinite; }
 .scroll-bounce { animation: bounce-slow 2s ease-in-out infinite; }
 
 @media (max-width: 639px) {
