@@ -13,13 +13,19 @@ const sectionHead = (lang, s, extra = '') => html`<div class="section-head">
 </div>`;
 
 function heroSection(lang) {
+  // Each page starts the terminal loop in its own language.
+  const start = lang === 'en' ? 1 : 0;
+  const greetings = [...hero.greetings.slice(start), ...hero.greetings.slice(0, start)];
+  const [first] = greetings;
+  const initial = hero.roles[1];
+  const data = JSON.stringify({ roles: hero.roles, greetings, initialRole: 1 }).replace(/</g, '\\u003c');
   return html`<section id="top" class="hero">
   <div class="hero-dots" aria-hidden="true"></div>
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="container-page hero-grid">
     <div class="hero-copy">
       <h1 class="hero-name">${person.name}<span class="text-accent">.</span></h1>
-      <p class="hero-role">${hero.role}</p>
+      <p class="hero-role"><span id="role-prefix">${initial.prefix}:</span> <span class="hero-role-typed"><span id="typewriter-text">${initial.role}</span><span class="cursor-blink" aria-hidden="true">|</span></span></p>
       <p class="hero-bio">${t(hero.bio, lang)}</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">${t(hero.ctaProjects, lang)} ${icon('arrowUpRight', 'icon-sm')}</a>
@@ -31,8 +37,19 @@ function heroSection(lang) {
         </div>
       </div>
     </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="terminal-badge anim-float-badge"><span class="dot"></span><span id="terminal-badge-lang">${first[0]}</span></div>
+      <div class="terminal anim-float-card">
+        <div class="terminal-bar"><span class="lights"><i></i><i></i><i></i></span><span class="terminal-title">naufal@portfolio: ~/hello</span><span class="terminal-status"><i></i>active</span></div>
+        <div class="terminal-body">
+          <div><span class="prompt">$</span> <span id="terminal-cmd-display">${first[1]} ${first[2]}</span><span class="cursor-block cursor-blink">█</span></div>
+          <div id="terminal-live-output" class="terminal-output">${first[3]}</div>
+        </div>
+      </div>
+    </div>
   </div>
   <div class="hero-foot"><div class="container-page"><a class="scroll-cue scroll-bounce" href="#about" aria-label="${t(hero.scrollLabel, lang)}">${t(hero.scroll, lang)} ${icon('chevronDown', 'icon-sm')}</a></div></div>
+  <script type="application/json" id="hero-data">${raw(data)}</script>
 </section>`;
 }
 

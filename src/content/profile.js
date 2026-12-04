@@ -2,7 +2,12 @@
 // languages) or an { id, en } pair.
 
 export const hero = {
-  role: 'Security-minded Fullstack Developer',
+  // The prefix changes together with the typed role.
+  roles: [
+    { prefix: 'Fullstack Developer', role: 'Frontend Developer' },
+    { prefix: 'Fullstack Developer', role: 'Backend Developer' },
+    { prefix: 'Cybersecurity', role: 'Web Security' },
+  ],
   bio: {
     id: 'Saya membangun aplikasi web dari database sampai antarmuka, dan memperlakukan keamanan sebagai bagian dari desain, bukan tambahan di akhir.',
     en: 'I build web applications from the database to the interface, and treat security as part of the design, not an afterthought.',
@@ -11,6 +16,17 @@ export const hero = {
   ctaCv: { id: 'Unduh CV', en: 'Download CV' },
   scroll: { id: 'Gulir', en: 'Scroll' },
   scrollLabel: { id: 'Gulir ke bagian Tentang', en: 'Scroll to the About section' },
+  // Terminal greetings; each page starts with its own language.
+  greetings: [
+    ['Indonesia', 'python', 'hello_indonesia.py', 'Halo, dunia!'],
+    ['English', 'node', 'hello_english.js', 'Hello, world!'],
+    ['Jawa', 'php', 'hello_jawa.php', 'Sugeng rawuh, jagad!'],
+    ['日本語', 'python', 'hello_japanese.py', 'こんにちは、世界！'],
+    ['Español', 'python', 'hello_spanish.py', '¡Hola, mundo!'],
+    ['Français', 'python', 'hello_french.py', 'Bonjour, le monde !'],
+    ['한국어', 'python', 'hello_korean.py', '안녕하세요, 세계!'],
+    ['中文', 'python', 'hello_mandarin.py', '你好，世界！'],
+  ],
 };
 
 export const about = {
