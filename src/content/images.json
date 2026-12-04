@@ -1,0 +1,194 @@
+{
+ "arsipal/01-login": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "arsipal/02-dashboard": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "arsipal/03-dokumen": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "arsipal/04-dashboard-gelap": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "arsipal/05-ponsel": {
+  "w": 1100,
+  "h": 900,
+  "tw": 800,
+  "th": 655
+ },
+ "arsipal/06-aktivitas": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "arsipal/07-unggah-kosong": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "arsipal/08-unggah-terisi": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "arsipal/09-ubah-dokumen": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "arsipal/10-sampah": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "arsipal/11-riwayat-masuk": {
+  "w": 1440,
+  "h": 1000,
+  "tw": 800,
+  "th": 556
+ },
+ "dekstra/01-dashboard-warga": {
+  "w": 1440,
+  "h": 810,
+  "tw": 800,
+  "th": 450
+ },
+ "dekstra/02-pengajuan-baru": {
+  "w": 1440,
+  "h": 817,
+  "tw": 800,
+  "th": 454
+ },
+ "dekstra/03-verifikasi-surat": {
+  "w": 1440,
+  "h": 810,
+  "tw": 800,
+  "th": 450
+ },
+ "dekstra/04-dashboard-rt": {
+  "w": 1440,
+  "h": 816,
+  "tw": 800,
+  "th": 453
+ },
+ "perpusku/01-masuk": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/02-dashboard": {
+  "w": 1440,
+  "h": 1010,
+  "tw": 800,
+  "th": 561
+ },
+ "perpusku/03-peminjaman": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/04-katalog": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/05-pinjaman-saya": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/06-dashboard-gelap": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/07-ponsel": {
+  "w": 780,
+  "h": 1688,
+  "tw": 420,
+  "th": 909
+ },
+ "perpusku/08-daftar": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/09-koleksi": {
+  "w": 1440,
+  "h": 1250,
+  "tw": 800,
+  "th": 694
+ },
+ "perpusku/10-detail-buku": {
+  "w": 1440,
+  "h": 972,
+  "tw": 800,
+  "th": 540
+ },
+ "perpusku/11-tambah-buku": {
+  "w": 1440,
+  "h": 1124,
+  "tw": 800,
+  "th": 624
+ },
+ "perpusku/12-anggota": {
+  "w": 1440,
+  "h": 1250,
+  "tw": 800,
+  "th": 694
+ },
+ "perpusku/13-catat-peminjaman": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/14-pesan": {
+  "w": 1440,
+  "h": 1250,
+  "tw": 800,
+  "th": 694
+ },
+ "perpusku/15-aktivitas": {
+  "w": 1440,
+  "h": 1250,
+  "tw": 800,
+  "th": 694
+ },
+ "perpusku/16-akun": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ },
+ "perpusku/17-kotak-masuk": {
+  "w": 1440,
+  "h": 900,
+  "tw": 800,
+  "th": 500
+ }
+}

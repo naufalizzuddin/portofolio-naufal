@@ -18,7 +18,10 @@
     "date": "2026-10-19",
     "file": "/certificates/full-stack-development.pdf",
     "kind": "Pelatihan",
-    "note": "149 jam pelatihan · arsitektur, deployment, CI/CD, dan UAT",
+    "note": {
+      "id": "149 jam pelatihan · arsitektur, deployment, CI/CD, dan UAT",
+      "en": "149 training hours · architecture, deployment, CI/CD, and UAT"
+    },
     "attachments": []
   },
   {
@@ -40,7 +43,10 @@
     "date": "2026-03-16",
     "file": "/certificates/associate-data-scientist.pdf",
     "kind": "Pelatihan",
-    "note": "31 jam pelatihan · Python, Pandas, NumPy, dan scikit-learn",
+    "note": {
+      "id": "31 jam pelatihan · Python, Pandas, NumPy, dan scikit-learn",
+      "en": "31 training hours · Python, Pandas, NumPy, and scikit-learn"
+    },
     "attachments": []
   },
   {
@@ -51,7 +57,10 @@
     "date": "2026-10-19",
     "file": "/certificates/frontend-backend.pdf",
     "kind": "Pelatihan",
-    "note": "289 jam pelatihan · React, Express.js, database, dan pengujian",
+    "note": {
+      "id": "289 jam pelatihan · React, Express.js, database, dan pengujian",
+      "en": "289 training hours · React, Express.js, databases, and testing"
+    },
     "attachments": []
   },
   {
@@ -62,7 +71,10 @@
     "date": "2026-10-15",
     "file": "/certificates/intermediate-web-developer.pdf",
     "kind": "Pelatihan",
-    "note": "12,5 jam pelatihan",
+    "note": {
+      "id": "12,5 jam pelatihan",
+      "en": "12.5 training hours"
+    },
     "attachments": []
   },
   {
@@ -73,7 +85,10 @@
     "date": "2026-10-15",
     "file": "/certificates/fundamental-web-developer.pdf",
     "kind": "Pelatihan",
-    "note": "11,5 jam pelatihan",
+    "note": {
+      "id": "11,5 jam pelatihan",
+      "en": "11.5 training hours"
+    },
     "attachments": []
   },
   {
@@ -84,7 +99,10 @@
     "date": "2026-10-15",
     "file": "/certificates/programming-fundamental.pdf",
     "kind": "Pelatihan",
-    "note": "102 jam pelatihan · HTML, CSS, JavaScript, dan DOM",
+    "note": {
+      "id": "102 jam pelatihan · HTML, CSS, JavaScript, dan DOM",
+      "en": "102 training hours · HTML, CSS, JavaScript, and the DOM"
+    },
     "attachments": []
   },
   {
@@ -95,7 +113,10 @@
     "date": "2026-10-01",
     "file": "/certificates/final-cybersecurity.pdf",
     "kind": "Pelatihan",
-    "note": "78 jam pelatihan · deteksi, respons, dan otomasi Python",
+    "note": {
+      "id": "78 jam pelatihan · deteksi, respons, dan otomasi Python",
+      "en": "78 training hours · detection, response, and Python automation"
+    },
     "attachments": []
   },
   {
@@ -106,7 +127,10 @@
     "date": "2026-09-25",
     "file": "/certificates/intermediate-cybersecurity-ai.pdf",
     "kind": "Pelatihan",
-    "note": "108 jam pelatihan",
+    "note": {
+      "id": "108 jam pelatihan",
+      "en": "108 training hours"
+    },
     "attachments": []
   },
   {
@@ -117,7 +141,10 @@
     "date": "2026-01-08",
     "file": "/certificates/cybersecurity-dsarea.pdf",
     "kind": "Pelatihan",
-    "note": "Nilai A · Desember 2025–Januari 2026",
+    "note": {
+      "id": "Nilai A · Desember 2025–Januari 2026",
+      "en": "Grade A · December 2025–January 2026"
+    },
     "attachments": []
   },
   {
@@ -139,7 +166,10 @@
     "date": "2026-03-21",
     "file": "/certificates/intermediate-network.pdf",
     "kind": "Pelatihan",
-    "note": "12 jam pelatihan",
+    "note": {
+      "id": "12 jam pelatihan",
+      "en": "12 training hours"
+    },
     "attachments": []
   },
   {
@@ -150,7 +180,10 @@
     "date": "2026-03-21",
     "file": "/certificates/fundamental-network.pdf",
     "kind": "Pelatihan",
-    "note": "12 jam pelatihan",
+    "note": {
+      "id": "12 jam pelatihan",
+      "en": "12 training hours"
+    },
     "attachments": []
   },
   {
@@ -175,7 +208,10 @@
     "note": "",
     "attachments": [
       {
-        "label": "Surat penyelesaian",
+        "label": {
+          "id": "Surat penyelesaian",
+          "en": "Completion letter"
+        },
         "file": "/certificates/ccna-introduction-letter.pdf"
       }
     ]
@@ -191,20 +227,29 @@
     "note": "",
     "attachments": [
       {
-        "label": "Surat penyelesaian",
+        "label": {
+          "id": "Surat penyelesaian",
+          "en": "Completion letter"
+        },
         "file": "/certificates/it-essentials-letter.pdf"
       }
     ]
   },
   {
     "id": "intro-data-science",
-    "title": "Pengenalan Data Science dan Pemanfaatannya di Berbagai Sektor",
+    "title": {
+      "id": "Pengenalan Data Science dan Pemanfaatannya di Berbagai Sektor",
+      "en": "Introduction to Data Science and Its Uses Across Sectors"
+    },
     "issuer": "Komdigi · Micro Skill",
     "category": "data",
     "date": "2026-02-26",
     "file": "/certificates/intro-data-science.pdf",
     "kind": "Pelatihan",
-    "note": "1 jam pelatihan",
+    "note": {
+      "id": "1 jam pelatihan",
+      "en": "1 training hour"
+    },
     "attachments": []
   },
   {
@@ -215,7 +260,10 @@
     "date": "2026-01-02",
     "file": "/certificates/revou-data-analytics.pdf",
     "kind": "Pelatihan",
-    "note": "Mini course selama satu minggu",
+    "note": {
+      "id": "Mini course selama satu minggu",
+      "en": "One-week mini course"
+    },
     "attachments": []
   },
   {
@@ -226,10 +274,16 @@
     "date": "2024-11-25",
     "file": "/certificates/huawei-hcia-ai.png",
     "kind": "Penyelesaian kursus",
-    "note": "Tersedia dalam dua versi bahasa",
+    "note": {
+      "id": "Tersedia dalam dua versi bahasa",
+      "en": "Available in two language versions"
+    },
     "attachments": [
       {
-        "label": "Versi Bahasa Indonesia",
+        "label": {
+          "id": "Versi Bahasa Indonesia",
+          "en": "Indonesian version"
+        },
         "file": "/certificates/huawei-hcia-ai-indonesian.png"
       }
     ]
@@ -269,24 +323,36 @@
   },
   {
     "id": "toefl-itp",
-    "title": "TOEFL ITP · Skor 573",
+    "title": {
+      "id": "TOEFL ITP · Skor 573",
+      "en": "TOEFL ITP · Score 573"
+    },
     "issuer": "TOEFL ITP · Student Score Report",
     "category": "language",
     "date": "2026-10-30",
     "file": "/certificates/toefl-itp.pdf",
     "kind": "Laporan hasil tes",
-    "note": "Unofficial Student Score Report · Listening 56, Structure 56, Reading 60",
+    "note": {
+      "id": "Unofficial Student Score Report · Listening 56, Structure 56, Reading 60",
+      "en": "Unofficial Student Score Report · Listening 56, Structure 56, Reading 60"
+    },
     "attachments": []
   },
   {
     "id": "seu-english",
-    "title": "SEU English Proficiency Test · Skor 69",
+    "title": {
+      "id": "SEU English Proficiency Test · Skor 69",
+      "en": "SEU English Proficiency Test · Score 69"
+    },
     "issuer": "Service English Unit · Universitas Diponegoro",
     "category": "language",
     "date": "2026-04-29",
     "file": "/certificates/seu-english.pdf",
     "kind": "Hasil tes bahasa",
-    "note": "Setara SEU TOEFL Prediction 570",
+    "note": {
+      "id": "Setara SEU TOEFL Prediction 570",
+      "en": "Equivalent to SEU TOEFL Prediction 570"
+    },
     "attachments": []
   }
 ]

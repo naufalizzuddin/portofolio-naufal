@@ -1,6 +1,14 @@
 # Portofolio Naufal Izzuddin Taufik
 
-Website portofolio satu halaman berdasarkan desain HTML yang diberikan. Dibangun dengan Vite, JavaScript, dan Tailwind CSS. Proyek yang ditampilkan hanya Dekstra dan Arsipal.
+Situs portofolio dua bahasa (Indonesia dan Inggris) dengan halaman studi kasus untuk
+setiap proyek: Dekstra, Arsipal, dan Perpusku. Dibangun dengan Vite, JavaScript, dan
+Tailwind CSS. Semua halaman berupa HTML statis, jadi tetap terbaca tanpa JavaScript dan
+mudah diindeks mesin pencari.
+
+| Halaman | Indonesia | Inggris |
+| --- | --- | --- |
+| Beranda | `/` | `/en/` |
+| Studi kasus | `/proyek/<slug>/` | `/en/projects/<slug>/` |
 
 ## Menjalankan secara lokal
 
@@ -18,33 +26,58 @@ npm run build
 npm run preview
 ```
 
-Hasil build ada di `dist/`. Folder ini dibuat ulang setiap kali build; edit sumbernya di `index.html` dan `src/`.
+Hasil build ada di `dist/`.
+
+## Cara kerja
+
+Teks tidak ditulis langsung di HTML. Saat `npm run dev` atau `npm run build` berjalan,
+`scripts/build-pages.mjs` membuat delapan halaman HTML (beranda dan tiga studi kasus,
+masing-masing dalam dua bahasa), lalu `sitemap.xml` dan `robots.txt`. File hasilnya
+(`index.html`, `en/`, `proyek/`, `public/sitemap.xml`, `public/robots.txt`) tidak
+disimpan di git. Saat `npm run dev`, perubahan di `src/content` dan `src/render` langsung
+membuat ulang halaman.
+
+```text
+src/content/
+  site.js            alamat situs (SITE_URL), data diri, teks navigasi, meta SEO
+  profile.js         isi beranda: hero, tentang, keahlian, pengalaman, pendidikan, kontak
+  projects.js        isi studi kasus: ringkasan, kontribusi, tur halaman, cara kerja
+  certificates.json  daftar sertifikat
+  images.json        ukuran setiap screenshot (mencegah layout bergeser saat gambar dimuat)
+src/render/          template HTML (layout, beranda, studi kasus, ikon)
+src/main.js          tema, menu, animasi hero, filter sertifikat, salin email, lightbox
+src/style.css        token warna (tema gelap dan terang) dan komponen
+public/projects/     screenshot proyek dalam WebP (ukuran penuh dan -sm untuk thumbnail)
+public/certificates/ dokumen sertifikat asli
+```
+
+Setiap teks ditulis sebagai `{ id: '...', en: '...' }`, atau string biasa jika sama di
+kedua bahasa.
+
+### Menambah screenshot proyek
+
+1. Simpan gambar sebagai `public/projects/<slug>/<nama>.webp` (lebar maks. 1440 px) dan
+   thumbnail `<nama>-sm.webp` (lebar 800 px, atau 420 px untuk gambar potret).
+2. Tambahkan ukurannya di `src/content/images.json`.
+3. Tambahkan `[nama, judul, keterangan]` ke `gallery` proyek di `src/content/projects.js`.
+
+### Mengganti domain
+
+Ubah `SITE_URL` di `src/content/site.js`. Nilai ini dipakai untuk canonical, hreflang,
+Open Graph, dan sitemap.
 
 ## Deploy ke Vercel
 
-1. Push isi folder `portofolio` ini ke repository GitHub, lalu import repository tersebut di Vercel.
-2. Jika repository juga memuat proyek lain, atur **Root Directory** ke `portofolio`.
-3. Gunakan **Framework Preset: Vite**, **Install Command: npm ci**, **Build Command: npm run build**, dan **Output Directory: dist**. Konfigurasi ini sudah ada di `vercel.json`.
-4. Deploy. Tidak memerlukan environment variable, database, atau layanan email tambahan.
+1. Push repository ini ke GitHub, lalu import di Vercel.
+2. Konfigurasi sudah ada di `vercel.json`: preset Vite, `npm ci`, `npm run build`, output
+   `dist`, URL berakhiran `/`, header keamanan, dan cache untuk aset.
+3. Tidak memerlukan environment variable, database, atau layanan email.
 
-Alternatif menggunakan Vercel CLI dari folder ini:
+## Catatan
 
-```sh
-npx vercel
-```
-
-Periksa deployment preview, lalu gunakan `npx vercel --prod` saat siap mempublikasikan.
-
-## Konten dan aset
-
-- `index.html`: profil, keahlian, dua proyek, pengalaman, pendidikan, dan kontak.
-- `src/main.js`: menu mobile, navigasi aktif, tema, animasi, katalog sertifikat, dan draf email.
-- `src/certificates.json`: 25 entri yang menghubungkan seluruh 28 dokumen PDF/PNG dari ZIP. Dua surat Cisco dan versi Indonesia kursus Huawei dilampirkan pada entri terkait. `desktop.ini` tidak disertakan.
-- `public/certificates/`: dokumen asli dengan nama berkas yang aman untuk URL.
-- `public/CV_Naufal_Izzuddin_Taufik.pdf`: CV yang diberikan.
-- `public/images/naufal.jpg`: foto yang diekstrak dari CV.
-- `src/reference.css` dan `tailwind.config.js`: token serta animasi dari desain acuan; Tailwind dibuild secara lokal, tanpa Play CDN.
-- Seluruh 28 dokumen sertifikat, CV, foto, dan favicon mengembalikan HTTP 200 dari build produksi; ukuran berkas dan tipe PDF sesuai sumber.
-- Tidak ditemukan error atau warning pada console browser saat pemeriksaan akhir.
-
-Formulir tidak diuji sampai pengiriman email karena pengiriman dilakukan sendiri oleh pengunjung dari aplikasi emailnya.
+- Huruf Inter, JetBrains Mono, dan Space Grotesk disajikan sendiri lewat
+  `@fontsource-variable`, tanpa Google Fonts.
+- Formulir kontak membuka aplikasi email pengunjung (`mailto:`). Tombol **Salin email**
+  tersedia untuk pengunjung yang tidak memakai aplikasi email.
+- Screenshot Perpusku dan Arsipal berasal dari README masing-masing proyek. Screenshot
+  Dekstra berasal dari README DEKSTRA Web.
